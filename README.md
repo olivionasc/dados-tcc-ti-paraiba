@@ -173,7 +173,6 @@ Os arquivos estão organizados conforme sua finalidade:
 │   └── Scripts Python utilizados no tratamento
 │
 ├── dicionarios/
-│   ├── Dicionário de dados do SiSU
 │   └── Dicionário de dados do Censo
 │
 └── dados_tratados/
