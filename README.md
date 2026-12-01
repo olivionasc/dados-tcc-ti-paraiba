@@ -72,6 +72,40 @@ Foram selecionadas informações referentes aos cursos e às instituições de e
 
 Para a identificação dos cursos da área de Tecnologia da Informação e Comunicação (TIC), foi utilizado o campo `CO_CINE_AREA_GERAL`, considerando o código 06.
 
+## Dicionários de dados e padronização das variáveis
+
+Para auxiliar na interpretação das variáveis utilizadas na pesquisa, são disponibilizados os seguintes materiais:
+
+- **SiSU:** [Dicionário de Dados do SiSU — MEC](https://dadosabertos.mec.gov.br/sisu/item/133-dicionario-de-dados), documentação oficial das variáveis e seus respectivos significados.
+- **Censo da Educação Superior:** dicionário de dados disponibilizado neste repositório, contendo as descrições das variáveis utilizadas na pesquisa.
+
+### Padronização dos nomes das variáveis do SiSU
+
+Durante o tratamento da base do SiSU, foi identificada uma divergência na nomenclatura de determinadas colunas entre os arquivos referentes aos diferentes anos e edições do processo seletivo. Para garantir a uniformidade da estrutura dos dados e permitir sua consolidação e posterior análise, foi realizada a padronização dos nomes das variáveis.
+
+A tabela a seguir apresenta a correspondência entre os nomes utilizados nas bases tratadas e suas respectivas nomenclaturas originais:
+
+| Nome padronizado | Nome original |
+|---|---|
+| `ANO` | `NU_ANO` |
+| `EDICAO` | `NU_EDICAO` |
+| `UF_IES` | `SG_UF_IES` |
+| `SIGLA_IES` | — |
+| `NOME_CAMPUS` | `NO_CAMPUS` |
+| `CODIGO_CURSO` | `CO_IES_CURSO` |
+| `NOME_CURSO` | `NO_CURSO` |
+| `TP_COTA` | — |
+| `TIPO_MOD_CONCORRENCIA` | `TP_MOD_CONCORRENCIA` |
+| `MOD_CONCORRENCIA` | `DS_MOD_CONCORRENCIA` |
+| `QT_VAGAS_CONCORRENCIA` | — |
+| `APROVADO` | `ST_APROVADO` |
+| `CLASSIFICACAO` | `NU_CLASSIFICACAO` |
+| `NOTA_CORTE` | `NU_NOTACORTE` |
+| `MATRICULA` | `ST_MATRICULA` |
+| `NOTA_CANDIDATO` | `NU_NOTA_CANDIDATO` |
+
+Os nomes padronizados apresentados na tabela são os utilizados nos arquivos disponibilizados neste repositório. O símbolo `—` indica que a nomenclatura original não foi alterada.
+
 ## Abrangência da pesquisa
 
 A análise considera instituições públicas de ensino superior localizadas no estado da Paraíba.
